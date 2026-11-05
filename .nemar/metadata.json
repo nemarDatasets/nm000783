@@ -1,11 +1,38 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of joint attention in toddlers and preschoolers with autism (Piatti 2023)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and preschoolers, including children with autism spectrum disorder (ASD) and comparison children, during a live joint attention task. Children watched silent cartoon excerpts in solo and responding-to-joint-attention (RJA) conditions, testing whether ASD is associated with atypical cortical activation. Data are provided in BIDS-NIRS (SNIRF) format, converted from the public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS at 760 and 850 nm was recorded while children watched cartoon excerpts in solo and RJA conditions. Triggers mark condition selection, cues, static baseline and videos. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Alessandra Piatti": {
       "orcid": "0000-0003-0788-2600"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "joint attention"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "toddlers"
+    },
+    {
+      "term": "preschoolers"
+    },
+    {
+      "term": "social communication"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/pmvcfk2yvp",
@@ -25,48 +52,31 @@
     {
       "identifier": "10.2139/ssrn.4113672",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "55.70 MB (36 files)"
+    "347 MB (79 files)"
   ],
   "formats": [
+    ".cfg",
     ".json",
+    ".lay",
+    ".m",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers, with and without autism spectrum disorder (ASD), during a live joint attention task. Children watched silent cartoon excerpts as the object of joint attention while responding to joint attention (RJA) or a solo condition. The dataset tests whether children with ASD show atypical cortical activation during response to joint attention. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm during a live joint attention paradigm with solo and RJA conditions, cues, videos and static baselines. Raw Homer .nirs intensity data were converted to SNIRF 1.1 with no filtering or resampling. Events were coded by trigger numbers 1-8.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
-    },
-    {
-      "term": "joint attention"
-    },
-    {
-      "term": "toddlers"
-    },
-    {
-      "term": "pre-schoolers"
-    },
-    {
-      "term": "social cognition"
-    }
-  ],
-  "source_hash": "aea941dae8871917047911638d4b597a448fcfd0fe3d12469f8ce6e4c908b4c6"
+  "source_hash": "84c3c3192a829490dab6a37b4984bd9377e485607871103a462733ae11657b71"
 }
