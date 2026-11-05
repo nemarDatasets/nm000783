@@ -1,0 +1,832 @@
+{
+ "cid": "mendeley:pmvcfk2yvp",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/pmvcfk2yvp",
+ "time": "2026-11-04T13:52:13Z",
+ "recordings": [
+  {
+   "format": "nirs",
+   "n_samples": 2706,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "086cfaf97b376973",
+   "duration_s": 692.7448671342993,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "td04.nirs",
+   "size": 9037702
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2220,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "2129507aeb5c3921",
+   "duration_s": 568.3272745891147,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd11.nirs",
+   "size": 7946877
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2519,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "b0497fbdc2cf3695",
+   "duration_s": 644.8722543648558,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td09.nirs",
+   "size": 8614520
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2547,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "1eade74b0f3bd361",
+   "duration_s": 652.0403461164302,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td14.nirs",
+   "size": 8672159
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1187,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "8b3aa469203f31e2",
+   "duration_s": 303.87588961138704,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "td10.nirs",
+   "size": 5669050
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2222,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "bb88958b05b96670",
+   "duration_s": 568.8392811427987,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td12.nirs",
+   "size": 7947530
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1650,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "66698f20063ab0e0",
+   "duration_s": 422.4054067892069,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "asd18.nirs",
+   "size": 6710463
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2346,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "72d5d4144133dc0c",
+   "duration_s": 600.5836874711996,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd14.nirs",
+   "size": 8261586
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1463,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "6ce95b10de01b8f2",
+   "duration_s": 374.53279401976346,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td08.nirs",
+   "size": 6262967
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2658,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "2ed4d82fd2b3d8de",
+   "duration_s": 680.456709845886,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "asd15.nirs",
+   "size": 8924267
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2390,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "ee732233bedd1312",
+   "duration_s": 611.8478316522451,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd09.nirs",
+   "size": 8357165
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2357,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "1e6751eceaf13197",
+   "duration_s": 603.399723516461,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd03.nirs",
+   "size": 7929113
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2472,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "55f7d1fd4549b103",
+   "duration_s": 632.8401003532845,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td07.nirs",
+   "size": 8504435
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2362,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "1419d77adca6defa",
+   "duration_s": 604.6797399006707,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "asd10.nirs",
+   "size": 8293090
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2271,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "740807d540f10ffb",
+   "duration_s": 581.3834417080539,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd08.nirs",
+   "size": 7652305
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2476,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "897fac1c8c6669a5",
+   "duration_s": 633.8641134606523,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "asd04.nirs",
+   "size": 8523719
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2469,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "6b9a54292177026b",
+   "duration_s": 632.0720905227587,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd07.nirs",
+   "size": 8487883
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1100,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "0093dd3e7ba864d8",
+   "duration_s": 281.60360452613793,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "td17.nirs",
+   "size": 5370142
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1334,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "7826f3128ce938a6",
+   "duration_s": 341.50837130715274,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd12.nirs",
+   "size": 5862842
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2535,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "857c9bf59656d987",
+   "duration_s": 648.968306794327,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td13.nirs",
+   "size": 8659969
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2310,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "8662a00e444a48c7",
+   "duration_s": 591.3675695048896,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td01.nirs",
+   "size": 8169293
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1923,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "4f504470877777ee",
+   "duration_s": 492.29430136705747,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "td06.nirs",
+   "size": 7098415
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2553,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "2d58ef3e5b3dbd3f",
+   "duration_s": 653.5763657774819,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td15.nirs",
+   "size": 8697286
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2395,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "d38e0f53db2844ab",
+   "duration_s": 613.1278480364548,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd16.nirs",
+   "size": 8380339
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1691,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "ffe01e105534c99c",
+   "duration_s": 432.9015411397266,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td11.nirs",
+   "size": 6770564
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2775,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "78099402748f9208",
+   "duration_s": 710.4090932363935,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd13.nirs",
+   "size": 8841844
+  },
+  {
+   "format": "nirs",
+   "n_samples": 974,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "9de67a35e12a6bbc",
+   "duration_s": 249.34719164405303,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "td03.nirs",
+   "size": 4971514
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1877,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "e29793dc155cc3f8",
+   "duration_s": 480.51815063232806,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd05.nirs",
+   "size": 6971607
+  },
+  {
+   "format": "nirs",
+   "n_samples": 3203,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "863cc532a53b8cb2",
+   "duration_s": 819.9784957247452,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "asd06.nirs",
+   "size": 9685149
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1567,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "3b64e30e8f4db6e3",
+   "duration_s": 401.1571348113256,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd02.nirs",
+   "size": 6185702
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1770,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "e6dd34288b4222cb",
+   "duration_s": 453.12580001024014,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "td02.nirs",
+   "size": 6613401
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1090,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "f153320ba856180f",
+   "duration_s": 279.0435717577185,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "n_conditions": 8,
+   "path": "td05.nirs",
+   "size": 4941965
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2470,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "cfc426eee0d6d9bc",
+   "duration_s": 632.3280937996007,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd17.nirs",
+   "size": 8414854
+  },
+  {
+   "format": "nirs",
+   "n_samples": 2007,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "5577e5a370a40d6f",
+   "duration_s": 513.7985766217807,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "td16.nirs",
+   "size": 7498494
+  },
+  {
+   "format": "nirs",
+   "n_samples": 1615,
+   "n_series": 84,
+   "fs": 3.9062,
+   "fp": "61508071ffa0725d",
+   "duration_s": 413.4452920997389,
+   "n_pairs": 42,
+   "n_sources": 16,
+   "n_detectors": 17,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [],
+   "n_conditions": 8,
+   "path": "asd01.nirs",
+   "size": 6448220
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "nirs": 35,
+  "m": 3,
+  "mat": 2,
+  "lay": 1,
+  "cfg": 1,
+  "txt": 1
+ },
+ "n_files": 43,
+ "bytes": 305147140,
+ "n_entries": 43,
+ "bids_dirs": [],
+ "kind_counts": {
+  "nirs": 35,
+  "generic": 3
+ },
+ "state": "measured",
+ "seconds": 5.9,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

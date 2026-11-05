@@ -1,0 +1,21 @@
+{
+ "task": "jointattention",
+ "group_regex": "^(asd|td)\\d+\\.nirs$",
+ "subjects_expected": 35,
+ "subjects_evidence": "35 Homer files, one per child: asd01..asd18 and td01..td17 (release file names); all fingerprints distinct.",
+ "participants_note": [
+  "group is the file-name prefix of the release: asd = child with autism spectrum disorder, td = comparison child (typically developing, read from the prefix and the study description)."
+ ],
+ "events_note": "Trigger codes, from the release file triggers.txt: 1 = experimenter selects solo condition, 2 = experimenter selects RJA condition, 3 = experimenter resumes after a break (1-3: nothing happens for the participant), 4 = solo cue, 5 = RJA cue, 6 = static baseline, 7 = solo video, 8 = RJA video. trial_type is the trigger number 1..8 in every file (source files without Homer condition names, where the reader would say condition_<k>, are mapped to <k>). value -1 marks stimuli disabled in Homer in the source file.",
+ "not_converted_note": "Not converted: triggers.txt (trigger code definitions, summarised under Events), preprocessed_fieldtrip.mat and groupResults.mat (processed / group results), aleNIRS.lay and fNIRSpaper.cfg (FieldTrip layout and config) and the MATLAB analysis scripts. They stay available from the source repository.",
+ "trial_type_map": {
+  "condition_1": "1",
+  "condition_2": "2",
+  "condition_3": "3",
+  "condition_4": "4",
+  "condition_5": "5",
+  "condition_6": "6",
+  "condition_7": "7",
+  "condition_8": "8"
+ }
+}
