@@ -1,0 +1,9 @@
+{
+  "TaskName": "jointattention",
+  "SamplingFrequency": 3.90625,
+  "NIRSChannelCount": 84,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 17,
+  "RecordingDuration": 568.832,
+  "RecordingType": "continuous"
+}
