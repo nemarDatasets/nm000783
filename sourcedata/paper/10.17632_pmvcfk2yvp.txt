@@ -1,0 +1,20 @@
+# Plain text of the repository record: Alessandra Piatti (first author) (2023). Joint attention in toddlers and pre-schoolers with ASD: fNIRS data. https://doi.org/10.17632/pmvcfk2yvp
+# Source of this copy: https://api.datacite.org/dois/10.17632%2Fpmvcfk2yvp (version n/a), retrieved 2026-11-08T15:37:49Z; source sha256 8f1176283c822b83da12f2bfb3b6839347cdbc905b228690c8cf581282a5e3d7.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: Joint attention in toddlers and pre-schoolers with ASD: fNIRS data
+
+Creators: Alessandra Piatti
+
+Publisher: Mendeley; publication year 2023; DOI 10.17632/pmvcfk2yvp; version None
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International (Embargo: [screened]T23:59:59) 
+
+## record > description (Abstract)
+
+The hypothesis was tested that children with autism spectrum disorder (ASD) would show atypical activation during response to joint attention in a live task. For each child, fNIRS data were collected while they watched silent excerpts from a cartoon (the object of joint attention) which were introduced by a computer sound (solo attention condition) or by the experimenter (joint attention condition) and were interspliced by a static baseline. The results of this study suggest that, unlike their TD peers, children with ASD do not show clear signs of activation during RJA in right temporal cortical areas. On the contrary, haemodynamic activity in the same region seemed to indicate deactivation during RJA as compared to solo attention (at least for HbO), which was interpreted as a possible sign of disengagement from a challenging stimulus, namely a social one.

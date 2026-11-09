@@ -1,0 +1,106 @@
+{
+ "nm": "nm000783",
+ "written_utc": "2026-11-08T16:58:26Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000783",
+  "branch": "main",
+  "sha": "0e2e2d2ba78beddd73e6b4125adb7d5389eba45c",
+  "commit_date": "2026-11-05T18:47:10+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:41:03Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.17632/pmvcfk2yvp",
+  "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.17632%2Fpmvcfk2yvp",
+  "indexed_text": "text/nm000783__9.txt",
+  "kind": "repository-record",
+  "first_author": "Alessandra Piatti",
+  "year": 2023,
+  "licence_of_this_copy": "[withheld by the privacy screen]",
+  "plain_text": "text/nm000783.txt",
+  "meta": "text/nm000783.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Mendeley record 'Joint attention in toddlers and pre-schoolers with ASD: fNIRS data' (abstract only)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.17632/pmvcfk2yvp",
+    "quote": "For each child, fNIRS data were collected while they watched silent excerpts from a cartoon",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17632%2Fpmvcfk2yvp [repository record (DataCite / repository API); paper doi:10.17632/pmvcfk2yvp; record > description (Abstract), paragraph 4 of text/nm000783__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "not stated",
+    "deposit": "35 sub-* folders (group column)"
+   },
+   {
+    "what": "authors",
+    "paper": "Alessandra Piatti",
+    "deposit": "Authors: Alessandra Piatti"
+   }
+  ],
+  "note": "repository record only"
+ },
+ "fields": [
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "right temporal cortex"
+    ],
+    "quote": "children with ASD do not show clear signs of activation during RJA in right temporal cortical areas",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17632%2Fpmvcfk2yvp [repository record (DataCite / repository API); paper doi:10.17632/pmvcfk2yvp; record > description (Abstract), paragraph 4 of text/nm000783__9.txt]"
+   },
+   "verdict": "fill",
+   "note": "region named in the results summary, not a montage description"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "children",
+     "patients: autism spectrum disorder"
+    ],
+    "quote": "The hypothesis was tested that children with autism spectrum disorder (ASD) would show atypical activation during response to joint attention in a live task.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17632%2Fpmvcfk2yvp [repository record (DataCite / repository API); paper doi:10.17632/pmvcfk2yvp; record > description (Abstract), paragraph 4 of text/nm000783__9.txt]"
+   },
+   "verdict": "fill",
+   "note": "ASD and typically developing (TD) toddlers / preschoolers"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS of joint attention in toddlers and preschoolers with autism (Piatti 2023)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [
+   "$.document.licence_of_this_copy"
+  ],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}
