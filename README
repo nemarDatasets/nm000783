@@ -68,7 +68,7 @@ The hypothesis was tested that children with autism spectrum disorder (ASD) woul
 
 - Repository record: Alessandra Piatti (first author) (2023). Joint attention in toddlers and pre-schoolers with ASD: fNIRS data. https://doi.org/10.17632/pmvcfk2yvp
 - Association with this dataset: no-paper (data statement: Mendeley record 'Joint attention in toddlers and pre-schoolers with ASD: fNIRS data' (abstract only) / deposit ReferencesAndLinks https://doi.or [...]; N: not stated / deposit 35 sub-* folders (group column); authors: Alessandra Piatti / deposit Authors: Alessandra Piatti).
-- Checked against this deposit at commit 0e2e2d2ba78b (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 0e2e2d2ba78b (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.17632_pmvcfk2yvp.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
