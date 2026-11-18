@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during live response to joint attention in toddlers and preschoolers with and without autism (Piatti 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and preschoolers with and without autism spectrum disorder (ASD) during a live response-to-joint-attention task. Children watched silent cartoon excerpts that served as the object of joint attention, in order to test whether children with ASD show atypical cortical activation. Data are provided as raw continuous-wave intensity in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS was recorded at 760 and 850 nm with a 2-D probe layout while children took part in a live joint attention task with solo and response-to-joint-attention (RJA) conditions. Trigger codes mark experimenter condition selection, cues, static baseline and videos. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and preschoolers with and without autism spectrum disorder (ASD) during a live response-to-joint-attention task. Children watched silent cartoon excerpts that were the object of joint attention, in solo and response-to-joint-attention (RJA) conditions. The study tested whether children with ASD show atypical cortical activation during response to joint attention. Data are provided in BIDS-NIRS format (SNIRF) with two wavelengths (760 and 850 nm).",
+  "methods_description": "Continuous-wave fNIRS (760 and 850 nm) was recorded while children watched cartoon excerpts in solo and live response-to-joint-attention conditions, with trigger codes marking cues, videos and static baselines. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -78,5 +78,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "9897fe28c0f3ad7fee2106a677599b682442f460c33aa00987ecbb7cd9fed87b"
+  "source_hash": "a6ba01e7fc65a55e104454f985702ba572683d49b48ed47f7516567eea4b06f9"
 }
