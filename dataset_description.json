@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during live response to joint attention in toddlers and preschoolers with and without autism (Piatti 2023)",
+  "Name": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -8,7 +8,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/pmvcfk2yvp",
-    "https://data.mendeley.com/datasets/pmvcfk2yvp"
+    "https://data.mendeley.com/datasets/pmvcfk2yvp",
+    "https://doi.org/10.1002/aur.3149"
   ],
   "GeneratedBy": [
     {
@@ -25,5 +26,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.8"
+  "Version": "1.0.8",
+  "EthicsApprovals": [
+    "Ethische Commissie Psychologie en Pedagogische Wetenschappen, Ghent University (approval code: 2016/85)"
+  ]
 }
