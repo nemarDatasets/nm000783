@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers with and without autism spectrum disorder (ASD) during a live response to joint attention task. Children watched silent cartoon excerpts that served as the object of joint attention, in solo and response-to-joint-attention (RJA) conditions. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley release, intended to test whether children with ASD show atypical activation during response to joint attention.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 760 and 850 nm) was recorded while children watched silent cartoon excerpts in solo and live response-to-joint-attention conditions. Raw Homer .nirs files were converted to SNIRF 1.1 with event triggers coded 1-8 (condition selection, cues, static baseline, solo video, RJA video).",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers with and without autism spectrum disorder (ASD) during a live response-to-joint-attention task. Children watched silent cartoon excerpts that were the object of joint attention, in solo and joint-attention conditions. The data were designed to test whether children with ASD show atypical cortical activation during joint attention. They are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS (wavelengths 760 and 850 nm) was recorded from 35 children during a live joint attention task with solo and response-to-joint-attention (RJA) conditions, cartoon video stimuli, and static baseline periods. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,9 +19,7 @@
       "term": "joint attention"
     },
     {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+      "term": "autism spectrum disorder"
     },
     {
       "term": "toddlers"
@@ -30,7 +28,7 @@
       "term": "preschool children"
     },
     {
-      "term": "social communication"
+      "term": "social cognition"
     }
   ],
   "related_identifiers": [
@@ -84,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "75152e441e694282e104280dca11115e607ba0173feea3afc974e575a7864683"
+  "source_hash": "5418128b520aa48a23ca55d0bcc9ae277d283e26b02381341fa5cedaf0ab9c2a"
 }
