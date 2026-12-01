@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers with autism spectrum disorder (ASD) and comparison children. The children watched silent cartoon excerpts in a live joint attention task, which was designed to test whether children with ASD show atypical activation during response to joint attention. The data are converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm while children watched silent cartoon excerpts in a live joint attention paradigm with solo and responding-to-joint-attention (RJA) conditions. Trigger codes mark experimenter selections, cues, static baseline and videos. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers, with and without autism spectrum disorder (ASD), during a live response-to-joint-attention task. Children watched silent cartoon excerpts that served as the object of joint attention, in solo and responding-to-joint-attention (RJA) conditions. The data test whether children with ASD show atypical cortical activation during response to joint attention. They are provided in BIDS-NIRS format (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS (wavelengths 760 and 850 nm) was recorded while children watched silent cartoon excerpts in solo and RJA conditions, with a static baseline. Trigger codes mark condition selection, cues, baseline and videos. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,7 +76,6 @@
     ".mat",
     ".md",
     ".nirs",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -84,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "63e8db27e526c4e815e75bc1199af7758f4965836120d0d8d5cc77127d7cb9fb"
+  "source_hash": "ab300b2c08f14feba75b48cd57d6c95eab5e0f91f34e0f9d3a2c137d9bcc9ad5"
 }
