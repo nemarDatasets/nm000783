@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers, with and without autism spectrum disorder (ASD), during a live response-to-joint-attention task. Children watched silent cartoon excerpts that served as the object of joint attention, in solo and responding-to-joint-attention (RJA) conditions. The data test whether children with ASD show atypical cortical activation during response to joint attention. They are provided in BIDS-NIRS format (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 760 and 850 nm) was recorded while children watched silent cartoon excerpts in solo and RJA conditions, with a static baseline. Trigger codes mark condition selection, cues, baseline and videos. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers, with and without autism spectrum disorder (ASD), during a live response-to-joint-attention task. Children watched silent cartoon excerpts while activation was measured, to test whether children with ASD show atypical neural responses to joint attention. The data are provided in BIDS-NIRS format (SNIRF) at two wavelengths (760 and 850 nm).",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 3.9 Hz while children watched cartoon excerpts in solo and response-to-joint-attention (RJA) conditions. Original Homer .nirs files were converted to SNIRF without filtering or resampling, and event triggers were mapped to trial types.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "toddlers"
     },
     {
-      "term": "preschool children"
+      "term": "pre-schoolers"
     },
     {
       "term": "social communication"
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ab300b2c08f14feba75b48cd57d6c95eab5e0f91f34e0f9d3a2c137d9bcc9ad5"
+  "source_hash": "14fc7ee2ee4d144fafaf63a19bf3969660e6f92bdb8c05e41b6b310ea409f644"
 }
