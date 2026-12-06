@@ -6,6 +6,11 @@ NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 The hypothesis was tested that children with autism spectrum disorder (ASD) would show atypical activation during response to joint attention in a live task. For each child, fNIRS data were collected while they watched silent excerpts from a cartoon (the object of joint attention) which were [...]
 
+
+## Citation and contact
+
+Alessandra Piatti. "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data". https://data.mendeley.com/datasets/pmvcfk2yvp. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:pmvcfk2yvp)
@@ -15,6 +20,17 @@ The hypothesis was tested that children with autism spectrum disorder (ASD) woul
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
 - Associated paper (confirmed): https://doi.org/10.1002/aur.3149 (preprint doi:10.2139/ssrn.4113672) (Neural Correlates of Response to Joint Attention in Toddlers and Pre-Schoolers with Asd, and Their Relation to Social-Communicative Abilities: An Fnirs and Behavioural Study)
+
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Ethische Commissie Psychologie en Pedagogische Wetenschappen, Ghent University (approval code: 2016/85).
+
+
+## At a glance
+
+- 35 participant(s); 35 SNIRF recording(s); task(s): jointattention; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

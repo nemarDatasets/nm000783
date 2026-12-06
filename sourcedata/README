@@ -6,7 +6,7 @@
 - Title (repository metadata): Joint attention in toddlers and pre-schoolers with ASD: fNIRS data
 - Retrieved: 2026-11-03T21:20:01Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/); see LICENCE-source.txt.
-- Files: 43 of 43 original files (305,147,140 of 305,147,140 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 43 of 43 original files (305,147,140 of 305,147,140 bytes), same relative paths as released.
 - Checksums: mendeley_pmvcfk2yvp/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 43}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 45 files) are not part of the release and are not included.
 
