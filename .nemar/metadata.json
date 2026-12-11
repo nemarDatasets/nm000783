@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and pre-schoolers, with and without autism spectrum disorder (ASD), during a live response-to-joint-attention task. Children watched silent cartoon excerpts while activation was measured, to test whether children with ASD show atypical neural responses to joint attention. The data are provided in BIDS-NIRS format (SNIRF) at two wavelengths (760 and 850 nm).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 3.9 Hz while children watched cartoon excerpts in solo and response-to-joint-attention (RJA) conditions. Original Homer .nirs files were converted to SNIRF without filtering or resampling, and event triggers were mapped to trial types.",
+  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years (18 with autism spectrum disorder, 17 typically developing) performing a joint attention paradigm. The task contrasted response to joint attention (RJA) with a solo attention condition, using silent cartoon excerpts and live experimenter gaze cues. The dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, with event markers and a NeuralReport quality-control summary.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 760 and 850 nm. Each child completed one joint attention run with solo attention and response-to-joint-attention conditions, cued by a computer sound or a live experimenter gaze shift, followed by silent cartoon excerpts and static baseline screens. Original Homer .nirs files were converted to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "toddlers"
     },
     {
-      "term": "pre-schoolers"
+      "term": "preschool children"
     },
     {
       "term": "social communication"
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "14fc7ee2ee4d144fafaf63a19bf3969660e6f92bdb8c05e41b6b310ea409f644"
+  "source_hash": "7f76f0a94eee579e3eaa155dfc0d4b1b099076ec8e754283b7e4292759029e49"
 }
