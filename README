@@ -1,91 +1,55 @@
 # Joint attention in toddlers and pre-schoolers with ASD: fNIRS data
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) dataset released by Alessandra Piatti on Mendeley Data (`https://doi.org/10.17632/pmvcfk2yvp.1`, Version 1).
 
-## Original description (repository metadata, shortened)
+## Upstream source and citation
 
-The hypothesis was tested that children with autism spectrum disorder (ASD) would show atypical activation during response to joint attention in a live task. For each child, fNIRS data were collected while they watched silent excerpts from a cartoon (the object of joint attention) which were [...]
-
-
-## Citation and contact
-
-Alessandra Piatti. "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data". https://data.mendeley.com/datasets/pmvcfk2yvp. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source
-
-- Repository: mendeley (mendeley:pmvcfk2yvp)
-- Dataset DOI: https://doi.org/10.17632/pmvcfk2yvp
-- URL: https://data.mendeley.com/datasets/pmvcfk2yvp
-- Creators (repository metadata): Alessandra Piatti
-- Publication year: 2023
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
-- Associated paper (confirmed): https://doi.org/10.1002/aur.3149 (preprint doi:10.2139/ssrn.4113672) (Neural Correlates of Response to Joint Attention in Toddlers and Pre-Schoolers with Asd, and Their Relation to Social-Communicative Abilities: An Fnirs and Behavioural Study)
-
-
-## Licence and ethics status (2026-12-06)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethische Commissie Psychologie en Pedagogische Wetenschappen, Ghent University (approval code: 2016/85).
-
+- **Source title**: "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data"
+- **Pinned versioned DOI & URL**: `10.17632/pmvcfk2yvp.1` (Version `1`, https://data.mendeley.com/datasets/pmvcfk2yvp/1)
+- **Creators (DataCite)**: Alessandra Piatti
+- **License**: CC-BY-4.0 (`https://creativecommons.org/licenses/by/4.0/`)
+- **Companion publication**: Piatti, A., Van der Paelt, S., Warreyn, P., & Roeyers, H. (2024). *Neural correlates of response to joint attention in toddlers and pre-schoolers with ASD, and their relation to social-communicative abilities: An fNIRS and behavioural study*. *Autism Research*, 17(6), 1106-1125. https://doi.org/10.1002/aur.3149
 
 ## At a glance
 
-- 35 participant(s); 35 SNIRF recording(s); task(s): jointattention; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
+- **Modality & data state**: Raw continuous-wave fNIRS (`DatasetType: "raw"`, SNIRF `dataType` 1 amplitude converted from Homer `.nirs` `d` matrices at 760 and 850 nm)
+- **Participants**: 35 toddlers and preschoolers aged 2-4 years (`18` ASD: `sub-asd01`..`sub-asd18`; `17` typically developing comparison children: `sub-td01`..`sub-td17`), matching Mendeley Data v1 and Piatti et al. (2024)
+- **Recordings & duration**: 35 SNIRF recordings (1 `task-jointattention` run per participant), 5.2270 hours total (35 unique SHA-256 checksums)
+- **Sampling rate & channels**: 3.90625 Hz; 84 `NIRSCWAMPLITUDE` channels per recording (42 source-detector pairs across 16 sources and 16 detectors x 2 wavelengths: 760 and 850 nm)
+- **Derivatives included**: `derivatives/neuralreport/` (4-file NeuralReport QC summary)
 
-## Contents of this copy
+## Conversion and scope (converted vs. omitted)
 
-- Recordings converted: 35 of 35 selected (nirs files in the release); subjects: 35; total duration: 5.227 h.
-- fNIRS recording files found by the census, by format: {'nirs': 35}. Only the nirs files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'m': 3, 'mat': 2, 'lay': 1, 'cfg': 1}. They stay available from the source repository.
-- Not converted: triggers.txt (trigger code definitions, summarised under Events), preprocessed_fieldtrip.mat and groupResults.mat (processed / group results), aleNIRS.lay and fNIRSpaper.cfg (FieldTrip layout and config) and the MATLAB analysis scripts. They stay available from the source repository.
-- Tasks (BIDS task labels): jointattention.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2940}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+### Converted into BIDS
+- All 35 raw Homer `.nirs` recordings (`asd01.nirs`..`asd18.nirs`, `td01.nirs`..`td17.nirs`) were converted to SNIRF 1.1 (`sub-asd01`..`sub-asd18`, `sub-td01`..`sub-td17`): raw continuous-wave intensity `d` -> `dataTimeSeries` (`dataType` 1), `t` -> `time`, `SD.MeasList` -> `measurementList`, `SD.Lambda` (760, 850 nm) -> `wavelengths`, 2-D layout coordinates `SD.SrcPos`/`DetPos` -> `optodes.tsv` (`z = n/a`), and stimulus onset vectors `s` -> `*_events.tsv`.
+- `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` are set to `"unknown"` in every SNIRF file.
+
+### Omitted from this BIDS repository
+- Derived Homer `procResult` fields inside `.nirs`, auxiliary `.nirs` `aux` vectors, FieldTrip group/preprocessed MATLAB files (`preprocessed_fieldtrip.mat`, `groupResults.mat`), FieldTrip layout and configuration files (`aleNIRS.lay`, `fNIRSpaper.cfg`), upstream MATLAB analysis scripts (`fNIRSanalyse.m`, `fNIRS_Paired_t.m`, `Homer2Fieldtrip_example.m`), the upstream trigger-code text file (transcribed in the Events section below), duplicate native `.nirs` copies under `sourcedata/`, and `subject_map.tsv` are omitted. All upstream extras remain available at https://doi.org/10.17632/pmvcfk2yvp.1.
 
 ## Participants
 
-- participants.tsv lists the 35 converted subjects. Columns group come from the source participants.tsv or the recording file headers (35 subjects).
-- group is the file-name prefix of the release: asd = child with autism spectrum disorder, td = comparison child (typically developing, read from the prefix and the study description).
-- Census value, population: clinical: asd, autism (source: metadata text).
-
-## Conversion
-
-- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 35 of 35 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
-
-## Optode positions
-
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (c) 2D layout only.
+- `participants.tsv` contains 35 rows (`participant_id` and `group`: `asd` for the 18 children with a confirmed or working diagnosis of autism spectrum disorder, `td` for the 17 typically developing comparison children), matching the 35 participants reported in Piatti et al. (2024).
 
 ## Events
 
-- 2371 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Trigger codes, from the release file triggers.txt: 1 = experimenter selects solo condition, 2 = experimenter selects RJA condition, 3 = experimenter resumes after a break (1-3: nothing happens for the participant), 4 = solo cue, 5 = RJA cue, 6 = static baseline, 7 = solo video, 8 = RJA video. trial_type is the trigger number 1.8 in every file (source files without Homer condition names, where the reader would say condition_<k>, are mapped to <k>). value -1 marks stimuli disabled in Homer in the source file.
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 2; 3; 4; 5; 6; 7; 8.
+- 2,371 stimulus events across 35 `*_events.tsv` files (`duration` is `n/a` because Homer `s` stores onset impulses only; `value = -1` marks stimuli disabled during upstream Homer manual trial screening).
+- Trigger code definitions from upstream `triggers.txt` (`trial_type` `1`-`8` in `task-jointattention_events.json`):
+  - `1`: Experimenter selects solo attention condition (setup marker; no stimulus change for participant)
+  - `2`: Experimenter selects response-to-joint-attention (RJA) condition (setup marker)
+  - `3`: Experimenter resumes session after a break (setup marker)
+  - `4`: Solo attention cue (computer sound introducing silent cartoon excerpt)
+  - `5`: Response-to-joint-attention (RJA) cue (live experimenter gaze/gaze-shift cue)
+  - `6`: Static baseline screen
+  - `7`: Solo attention silent cartoon video excerpt
+  - `8`: Response-to-joint-attention (RJA) silent cartoon video excerpt
 
-## Known gaps
+## Licence and ethics
 
-- associated paper (confirmed): https://doi.org/10.1002/aur.3149
+- **License**: `CC-BY-4.0` (DataCite rights for `10.17632/pmvcfk2yvp.1`; embargo ended `2023-05-04`; full text in `LICENSE`).
+- **Ethics approval** (verbatim from Piatti et al., *Autism Research*, 2024, Ethics Statement, https://doi.org/10.1002/aur.3149):
+  > "The testing protocol was approved by the local Ethical Committee, and parents or guardians provided informed consent in accordance with the Declaration of Helsinki. The study protocol was approved at Ghent University by the Ethische Commissie Psychologie en Pedagogische Wetenschappen, approval code: 2016/85."
 
-## Source data, code and quality checks (version 1.0.1)
+## Quality control (NeuralReport)
 
-- sourcedata/mendeley_pmvcfk2yvp/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-
-## Paper and verification
-
-- Repository record: Alessandra Piatti (first author) (2023). Joint attention in toddlers and pre-schoolers with ASD: fNIRS data. https://doi.org/10.17632/pmvcfk2yvp
-- Association with this dataset: no-paper (data statement: Mendeley record 'Joint attention in toddlers and pre-schoolers with ASD: fNIRS data' (abstract only) / deposit ReferencesAndLinks https://doi.or [...]; N: not stated / deposit 35 sub-* folders (group column); authors: Alessandra Piatti / deposit Authors: Alessandra Piatti).
-- Checked against this deposit at commit 0e2e2d2ba78b (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.17632_pmvcfk2yvp.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.regions (right temporal cortex); participants.population (children, patients: autism spectrum disorder).
-- Disagrees (0): nothing.
+- `derivatives/neuralreport/` provides the 4-file NeuralReport QC package (`dataset_description.json`, `README.md`, `summary.json`, `report.html`) computed over all 35 participants / 35 recordings (5.2270 hours, 0 corrupt/NaN/flatline recordings).

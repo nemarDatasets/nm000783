@@ -1,6 +1,0 @@
-Repository record: Joint attention in toddlers and pre-schoolers with ASD: fNIRS data
-DOI: https://doi.org/10.17632/pmvcfk2yvp
-Journal / year: n/a 2023
-File: 10.17632_pmvcfk2yvp.txt: plain text of the copy at https://api.datacite.org/dois/10.17632%2Fpmvcfk2yvp (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000783.meta.json (licence_of_this_copy); text record text/nm000783.txt; retrieved 2026-11-08T15:37:49Z.
-Please cite the repository record; the licence terms above apply to these files.

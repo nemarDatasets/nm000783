@@ -35,7 +35,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.17632/pmvcfk2yvp",
+      "identifier": "10.17632/pmvcfk2yvp.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },
@@ -48,11 +48,6 @@
       "identifier": "https://nemar.org/dataset/nm000783",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.2139/ssrn.4113672",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "10.1002/aur.3149",
@@ -69,13 +64,9 @@
     "347 MB (79 files)"
   ],
   "formats": [
-    ".cfg",
+    ".html",
     ".json",
-    ".lay",
-    ".m",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
