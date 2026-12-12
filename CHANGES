@@ -1,4 +1,4 @@
-1.0.13 2026-12-11
+1.0.13 2026-12-12
   - Pinned SourceDatasets to versioned Mendeley Data release DOI 10.17632/pmvcfk2yvp.1 (Version 1, https://data.mendeley.com/datasets/pmvcfk2yvp/1).
   - Updated EthicsApprovals to the exact verbatim sentence from Piatti et al. (2024, Autism Research, 10.1002/aur.3149) naming Ghent University Ethische Commissie Psychologie en Pedagogische Wetenschappen (approval code 2016/85).
   - Quarantined and removed unscreenable FieldTrip/MATLAB extras (aleNIRS.lay, .mat, duplicate .nirs) and subject_map.tsv under sourcedata/ and internal review markdown packets.
