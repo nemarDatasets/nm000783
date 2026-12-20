@@ -57,6 +57,7 @@ BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrar
 ## Directory layout
 
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-jointattention_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
-- `sub-asd01/` .. `sub-asd18/` and `sub-td01/` .. `sub-td17/` (`35` participant folders, `sub-*/nirs/`): `35` `*_nirs.snirf` recordings (`44` channels at `10.17` Hz) and BIDS sidecars.
+- `sub-asd01/` .. `sub-asd18/` (`18` ASD folders) and `sub-td01/` .. `sub-td17/` (`17` TD folders; `35` participant folders total, `sub-*/nirs/`): `35` `*_nirs.snirf` recordings (`84` channels at `3.91` Hz) and BIDS sidecars.
+- `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
 - `code/`: BIDS conversion and curation scripts.
