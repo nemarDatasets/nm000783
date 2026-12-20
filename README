@@ -25,7 +25,6 @@ BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrar
 - `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` are set to `"unknown"` in every SNIRF file.
 
 ### Omitted from this BIDS repository
-- Derived Homer `procResult` fields inside `.nirs`, auxiliary `.nirs` `aux` vectors, FieldTrip group/preprocessed MATLAB files (`preprocessed_fieldtrip.mat`, `groupResults.mat`), FieldTrip layout and configuration files (`aleNIRS.lay`, `fNIRSpaper.cfg`), upstream MATLAB analysis scripts (`fNIRSanalyse.m`, `fNIRS_Paired_t.m`, `Homer2Fieldtrip_example.m`), the upstream trigger-code text file (transcribed in the Events section below), duplicate native `.nirs` copies under `sourcedata/`, and `subject_map.tsv` are omitted. All upstream extras remain available at https://doi.org/10.17632/pmvcfk2yvp.1.
 
 ## Participants
 
@@ -59,5 +58,5 @@ BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrar
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-jointattention_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
 - `sub-asd01/` .. `sub-asd18/` (`18` ASD folders) and `sub-td01/` .. `sub-td17/` (`17` TD folders; `35` participant folders total, `sub-*/nirs/`): `35` `*_nirs.snirf` recordings (`84` channels at `3.91` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
+- `sourcedata/`: `2` retained upstream provenance files (see `sourcedata/README`).
 - `code/`: BIDS conversion and curation scripts.

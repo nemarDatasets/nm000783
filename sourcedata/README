@@ -10,4 +10,3 @@
 
 ## Scope omitted from `sourcedata/`
 
-The 35 upstream Homer `.nirs` files (converted into `sub-*/nirs/*_nirs.snirf`), FieldTrip/MATLAB processed matrices (`preprocessed_fieldtrip.mat`, `groupResults.mat`), FieldTrip layout/configuration files (`aleNIRS.lay`, `fNIRSpaper.cfg`), MATLAB scripts (`fNIRSanalyse.m`, `fNIRS_Paired_t.m`, `Homer2Fieldtrip_example.m`), the upstream trigger-code text note (transcribed in the root README Events section), and `subject_map.tsv` are omitted from `sourcedata/` so no unscreenable `.lay`/`.mat` binaries remain in the BIDS tree. All original files are archived at https://doi.org/10.17632/pmvcfk2yvp.1.
