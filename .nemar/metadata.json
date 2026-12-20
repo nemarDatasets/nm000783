@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years (18 with autism spectrum disorder and 17 typically developing comparison children) during a response-to-joint-attention task contrasted with a solo attention condition. The dataset is a BIDS-NIRS (SNIRF 1.1) conversion of a public Mendeley Data release, and includes stimulus event files and a NeuralReport quality-control derivative.",
-  "methods_description": "fNIRS was recorded at 760 and 850 nm with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 3.90625 Hz. Each child completed one joint attention run with silent cartoon excerpts in solo attention and live response-to-joint-attention conditions, plus static baseline screens. Homer .nirs files were converted to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 35 children aged 2-4 years, 18 with autism spectrum disorder and 17 typically developing, during a joint attention paradigm. The task contrasted response to joint attention with solo attention conditions using cartoon video excerpts. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release and include a NeuralReport quality-control derivative.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 3.90625 Hz. Each child completed one joint attention run, with stimulus onsets recorded as events for solo attention and response-to-joint-attention (RJA) conditions and a static baseline. Raw Homer .nirs files were converted to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,9 @@
       "term": "joint attention"
     },
     {
-      "term": "autism spectrum disorder"
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
       "term": "toddlers"
@@ -72,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "43513e1c16df22588f486f591dcd31479b41b9a9f3fb70c18435901e4f829e0f"
+  "source_hash": "2c24eac9c91e9272f98c2101dbf91563c8454d2d10a647b31e4f8ac3f17574c4"
 }
