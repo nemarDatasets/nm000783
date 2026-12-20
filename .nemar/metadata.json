@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 35 children aged 2-4 years, 18 with autism spectrum disorder and 17 typically developing, during a joint attention paradigm. The task contrasted response to joint attention with solo attention conditions using cartoon video excerpts. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release and include a NeuralReport quality-control derivative.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 3.90625 Hz. Each child completed one joint attention run, with stimulus onsets recorded as events for solo attention and response-to-joint-attention (RJA) conditions and a static baseline. Raw Homer .nirs files were converted to SNIRF 1.1.",
+  "description": "Continuous-wave fNIRS recordings from 35 toddlers and preschoolers aged 2-4 years (18 with autism spectrum disorder, 17 typically developing) performing a joint attention task. The task contrasted response to joint attention with solo attention conditions, using live experimenter gaze cues and silent cartoon excerpts. The dataset is a BIDS-NIRS (SNIRF) conversion of the Mendeley Data release and includes a NeuralReport quality-control derivative.",
+  "methods_description": "Raw continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 3.90625 Hz. Each child completed one joint attention run with response-to-joint-attention and solo attention conditions plus a static baseline. Homer .nirs files were converted to SNIRF 1.1 with events derived from stimulus onset vectors.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,9 +19,7 @@
       "term": "joint attention"
     },
     {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+      "term": "autism spectrum disorder"
     },
     {
       "term": "toddlers"
@@ -74,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2c24eac9c91e9272f98c2101dbf91563c8454d2d10a647b31e4f8ac3f17574c4"
+  "source_hash": "89de73bb50c10a8232face71704ba6046ad873ad41c0465b333a3909431b0704"
 }
