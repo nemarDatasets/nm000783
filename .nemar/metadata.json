@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years (18 with autism spectrum disorder, 17 typically developing) performing a joint attention paradigm. The task contrasted response to joint attention (RJA) with a solo attention condition, using silent cartoon excerpts and live experimenter gaze cues. The dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, with event markers and a NeuralReport quality-control summary.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 760 and 850 nm. Each child completed one joint attention run with solo attention and response-to-joint-attention conditions, cued by a computer sound or a live experimenter gaze shift, followed by silent cartoon excerpts and static baseline screens. Original Homer .nirs files were converted to SNIRF 1.1.",
+  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years (18 with autism spectrum disorder and 17 typically developing) performing a joint attention task. The task contrasts a response-to-joint-attention condition with a solo attention condition, using silent cartoon excerpts. This BIDS-NIRS (SNIRF 1.1) conversion of the Mendeley Data release includes events, optode layouts and a NeuralReport quality-control summary.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 3.90625 Hz. Each child completed one joint attention run with solo attention and response-to-joint-attention conditions, plus a static baseline. Original Homer .nirs files were converted to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7f76f0a94eee579e3eaa155dfc0d4b1b099076ec8e754283b7e4292759029e49"
+  "source_hash": "31f24dee49bc4af4ebd7f78cd45273afeb3f794afa2deb96fa6362a2ff3ab87d"
 }
