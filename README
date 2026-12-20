@@ -56,8 +56,7 @@ BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrar
 
 ## Directory layout
 
-- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
-- `sub-asd01/` .. `sub-asd18/` and `sub-td01/` .. `sub-td17/` (`35` participant folders, `sub-*/nirs/`): 35 SNIRF recordings (`84` channels per recording at `3.91` Hz) with `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` sidecars.
-- `sourcedata/`: upstream Mendeley (`10.17632/pmvcfk2yvp.1`) provenance and license notes (`sourcedata/README`, `sourcedata/LICENCE-source.txt`).
-- `code/`: BIDS conversion, processing, and quality-check scripts.
-- `derivatives/neuralreport/`: automated signal-quality summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-jointattention_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
+- `sub-asd01/` .. `sub-asd18/` and `sub-td01/` .. `sub-td17/` (`35` participant folders, `sub-*/nirs/`): `35` `*_nirs.snirf` recordings (`44` channels at `10.17` Hz) and BIDS sidecars.
+- `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
+- `code/`: BIDS conversion and curation scripts.
