@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "Continuous-wave fNIRS recordings from 35 toddlers and preschoolers aged 2-4 years (18 with autism spectrum disorder, 17 typically developing) performing a joint attention task. The task contrasted response to joint attention with solo attention conditions, using live experimenter gaze cues and silent cartoon excerpts. The dataset is a BIDS-NIRS (SNIRF) conversion of the Mendeley Data release and includes a NeuralReport quality-control derivative.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at 3.90625 Hz. Each child completed one joint attention run with response-to-joint-attention and solo attention conditions plus a static baseline. Homer .nirs files were converted to SNIRF 1.1 with events derived from stimulus onset vectors.",
+  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years, 18 with autism spectrum disorder and 17 typically developing, during a joint attention paradigm. The paradigm contrasted response to joint attention with solo attention conditions using silent cartoon excerpts. Data were recorded at 760 and 850 nm and converted from Homer .nirs files to BIDS-NIRS (SNIRF 1.1), with a NeuralReport quality-control derivative.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 16 detectors (42 source-detector pairs, 84 channels at 760 and 850 nm). Each child completed one joint attention run, with a live experimenter gaze cue for response to joint attention and a computer-sound cue for solo attention. Stimulus onsets were stored as events, and trials were screened manually in Homer.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,15 @@
       "term": "joint attention"
     },
     {
-      "term": "autism spectrum disorder"
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
       "term": "toddlers"
     },
     {
-      "term": "preschool children"
+      "term": "preschoolers"
     },
     {
       "term": "social communication"
@@ -72,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "89de73bb50c10a8232face71704ba6046ad873ad41c0465b333a3909431b0704"
+  "source_hash": "636db8518440e1c17e5c333afb60dcbd4d5fa14bfbf340b075ff4ea840e84270"
 }
