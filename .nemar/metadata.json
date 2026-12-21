@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years, 18 with autism spectrum disorder and 17 typically developing, during a joint attention paradigm. The paradigm contrasted response to joint attention with solo attention conditions using silent cartoon excerpts. Data were recorded at 760 and 850 nm and converted from Homer .nirs files to BIDS-NIRS (SNIRF 1.1), with a NeuralReport quality-control derivative.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 16 detectors (42 source-detector pairs, 84 channels at 760 and 850 nm). Each child completed one joint attention run, with a live experimenter gaze cue for response to joint attention and a computer-sound cue for solo attention. Stimulus onsets were stored as events, and trials were screened manually in Homer.",
+  "description": "Raw continuous-wave fNIRS recordings from 35 toddlers and pre-schoolers (18 with autism spectrum disorder and 17 typically developing comparison children; the companion paper reports children aged 2 to 5 years) performing a joint attention task. The task contrasted response to joint attention with solo attention conditions during silent cartoon viewing. The dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release and includes a NeuralReport quality-control derivative.",
+  "methods_description": "fNIRS was recorded at 3.90625 Hz with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at wavelengths of 760 and 850 nm. Each child completed one joint attention task run, with solo attention and response-to-joint-attention (RJA) conditions presented as silent cartoon excerpts, separated by static baseline screens.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,10 @@
       "term": "toddlers"
     },
     {
-      "term": "preschoolers"
+      "term": "preschool children"
     },
     {
-      "term": "social communication"
+      "term": "social cognition"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "636db8518440e1c17e5c333afb60dcbd4d5fa14bfbf340b075ff4ea840e84270"
+  "source_hash": "93742cbc6f5c911d5a24c725befd7e3be20ca3a6e7ecd9bff2a096fad5587fc8"
 }
