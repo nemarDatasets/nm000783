@@ -1,5 +1,7 @@
 # Joint attention in toddlers and pre-schoolers with ASD: fNIRS data
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) dataset released by Alessandra Piatti on Mendeley Data (`https://doi.org/10.17632/pmvcfk2yvp.1`, Version 1).
 
 ## Upstream source and citation
