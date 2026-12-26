@@ -1,3 +1,7 @@
+1.0.22	2026-12-26
+	- README: reported the intensity samples at or below zero in sub-asd02 and sub-asd12, and gave the source of the age range.
+	- No recording, channel, optode or event file changed.
+
 1.0.21	2026-12-26
 	- README: corrected the companion paper title, detector count (17) and trigger codes (1-8); listed the upstream files that are not included; removed the outdated sourcedata notice.
 	- EthicsApprovals and README: the two approval statements of the paper are now quoted separately.

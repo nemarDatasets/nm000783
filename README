@@ -13,7 +13,7 @@ BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrar
 ## At a glance
 
 - **Modality & data state**: Raw continuous-wave fNIRS (`DatasetType: "raw"`, SNIRF `dataType` 1 amplitude converted from Homer `.nirs` `d` matrices at 760 and 850 nm)
-- **Participants**: 35 toddlers and preschoolers aged 2-4 years (`18` ASD: `sub-asd01`..`sub-asd18`; `17` typically developing comparison children: `sub-td01`..`sub-td17`), matching Mendeley Data v1 and Piatti et al. (2024)
+- **Participants**: 35 toddlers and preschoolers aged 2 through 4 years, as stated in the abstract of the paper's preprint (https://doi.org/10.2139/ssrn.4113672) (`18` ASD: `sub-asd01`..`sub-asd18`; `17` typically developing comparison children: `sub-td01`..`sub-td17`), matching Mendeley Data v1 and Piatti et al. (2024)
 - **Recordings & duration**: 35 SNIRF recordings (1 `task-jointattention` run per participant), 5.2270 hours total (35 unique SHA-256 checksums)
 - **Sampling rate & channels**: 3.90625 Hz; 84 `NIRSCWAMPLITUDE` channels per recording (42 source-detector pairs across 16 sources and 17 detectors x 2 wavelengths: 760 and 850 nm)
 - **Device and coverage** (Piatti et al., 2024): NIRScout (NIRx, Germany); probe covering bilateral frontal, temporal, parietal and part of the occipital areas, with optodes at standard positions of the international 10-10 system
@@ -65,6 +65,10 @@ BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrar
 - `sub-asd01/` .. `sub-asd18/` (`18` ASD folders) and `sub-td01/` .. `sub-td17/` (`17` TD folders; `35` participant folders total, `sub-*/nirs/`): `35` `*_nirs.snirf` recordings (`84` channels at `3.91` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `code/`: BIDS conversion and curation scripts. To re-run `code/conversion/run.sh`, first download the Mendeley Data release into the input folder named in that script; the release files are not part of this repository.
+
+## Known data properties
+
+- Two recordings contain intensity samples at or below zero: `sub-asd02` (5 samples in 2 of 84 channels) and `sub-asd12` (206 samples in 20 of 84 channels). They are kept unchanged. Handle them before converting intensity to optical density, because the logarithm is undefined there.
 
 ## Optode layout
 
