@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years (18 with autism spectrum disorder and 17 typically developing) performing a joint attention paradigm. The paradigm contrasts response-to-joint-attention with solo attention conditions, using silent cartoon excerpts and live experimenter gaze cues. The data are a BIDS-NIRS (SNIRF) conversion of a Mendeley Data release, recorded at 760 and 850 nm with 84 channels covering bilateral frontal, temporal, parietal and part of the occipital areas.",
-  "methods_description": "fNIRS was recorded with a NIRScout system (NIRx) at 3.90625 Hz, using 16 sources and 17 detectors (42 source-detector pairs) at 760 and 850 nm. Optodes were placed at standard 10-10 positions over bilateral frontal, temporal, parietal and part of the occipital areas. Children completed one joint attention task run, with solo attention and response-to-joint-attention conditions, and a static baseline screen.",
+  "description": "This dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 35 children aged 2 to 4 years, 18 with autism spectrum disorder (ASD) and 17 typically developing comparison children. Participants performed a joint attention task contrasting response to joint attention with solo attention, shown as silent cartoon excerpts. The recordings were converted from the original Mendeley Data release (Homer .nirs) to BIDS-NIRS (SNIRF 1.1), with a NeuralReport quality-control derivative.",
+  "methods_description": "Data were recorded with a NIRx NIRScout system at 760 and 850 nm and a 3.90625 Hz sampling rate. The probe had 16 sources and 17 detectors forming 42 source-detector pairs (84 channels), covering bilateral frontal, temporal, parietal and part of the occipital areas at 10-10 system positions. Each child completed one joint attention run with solo attention and response-to-joint-attention (RJA) conditions, plus static baseline screens.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,9 @@
       "term": "joint attention"
     },
     {
-      "term": "autism spectrum disorder"
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
       "term": "toddlers"
@@ -51,6 +53,11 @@
       "identifier": "10.1002/aur.3149",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.2139/ssrn.4113672",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -72,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e97b0377368b745a68bdaaf0cee93e465561dd590264837f9ece3e500076f3b4"
+  "source_hash": "460b3afb26db5e09bee419eb4ac5ebb039364ad6b5ae01d71f38f43b4225891e"
 }
