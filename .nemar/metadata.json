@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "This dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 35 toddlers and preschoolers aged 2-4 years, 18 with autism spectrum disorder (ASD) and 17 typically developing comparison children. Participants completed a joint attention task contrasting response to joint attention with a solo attention condition. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release and support investigation of the neural correlates of joint attention in ASD.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 16 detectors (42 source-detector pairs, 84 channels) at a sampling rate of 3.90625 Hz. Children performed a joint attention task with solo attention and response-to-joint-attention (RJA) conditions, using silent cartoon excerpts and live experimenter gaze cues. Original Homer .nirs files were converted to SNIRF 1.1 with events derived from the stimulus onset vectors.",
+  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2-4 years (18 with autism spectrum disorder and 17 typically developing) performing a joint attention paradigm. The paradigm contrasts response-to-joint-attention with solo attention conditions, using silent cartoon excerpts and live experimenter gaze cues. The data are a BIDS-NIRS (SNIRF) conversion of a Mendeley Data release, recorded at 760 and 850 nm with 84 channels covering bilateral frontal, temporal, parietal and part of the occipital areas.",
+  "methods_description": "fNIRS was recorded with a NIRScout system (NIRx) at 3.90625 Hz, using 16 sources and 17 detectors (42 source-detector pairs) at 760 and 850 nm. Optodes were placed at standard 10-10 positions over bilateral frontal, temporal, parietal and part of the occipital areas. Children completed one joint attention task run, with solo attention and response-to-joint-attention conditions, and a static baseline screen.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "preschool children"
     },
     {
-      "term": "social communication"
+      "term": "social cognition"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7f1b466291040637031155d6730c993d2e938bbb65e49250c712e262aa3e3c22"
+  "source_hash": "e97b0377368b745a68bdaaf0cee93e465561dd590264837f9ece3e500076f3b4"
 }
