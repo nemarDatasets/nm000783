@@ -28,7 +28,8 @@
   ],
   "HowToAcknowledge": "Please cite Alessandra Piatti (2023), \"Joint attention in toddlers and pre-schoolers with ASD: fNIRS data\" (Version 1), Mendeley Data, https://doi.org/10.17632/pmvcfk2yvp.1, and Piatti, A., Van der Paelt, S., Warreyn, P., & Roeyers, H. (2024), Autism Research, https://doi.org/10.1002/aur.3149.",
   "EthicsApprovals": [
-    "The testing protocol was approved by the local Ethical Committee, and parents or guardians provided informed consent in accordance with the Declaration of Helsinki. The study protocol was approved at Ghent University by the Ethische Commissie Psychologie en Pedagogische Wetenschappen, approval code: 2016/85."
+    "The testing protocol was approved by the local Ethical Committee, and parents or guardians provided informed consent in accordance with the Declaration of Helsinki.",
+    "The study protocol was approved at Ghent University by the Ethische Commissie Psychologie en Pedagogische Wetenschappen, approval code: 2016/85."
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }

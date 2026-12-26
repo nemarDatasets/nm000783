@@ -1,3 +1,10 @@
+1.0.21	2026-12-26
+	- README: corrected the companion paper title, detector count (17) and trigger codes (1-8); listed the upstream files that are not included; removed the outdated sourcedata notice.
+	- EthicsApprovals and README: the two approval statements of the paper are now quoted separately.
+	- *_nirs.json: added Manufacturer (NIRx) and ManufacturersModelName (NIRScout) from the paper.
+	- participants.json: defined the two group levels. code/: removed references to unrelated datasets.
+	- No recording, channel, optode or event file changed.
+
 1.0.20	2026-12-26
 	- Removed personal contact email addresses from code/ scripts and removed dangling sourcedata/ documentation references.
 

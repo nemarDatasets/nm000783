@@ -1,8 +1,12 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label, one per child; asd and td prefixes give the group"
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Participant group as given in the source release",
+    "Levels": {
+      "asd": "child with a confirmed or working diagnosis of autism spectrum disorder",
+      "td": "typically developing comparison child"
+    }
   }
 }
