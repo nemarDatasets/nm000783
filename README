@@ -60,5 +60,9 @@ BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public functional near-infrar
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-jointattention_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
 - `sub-asd01/` .. `sub-asd18/` (`18` ASD folders) and `sub-td01/` .. `sub-td17/` (`17` TD folders; `35` participant folders total, `sub-*/nirs/`): `35` `*_nirs.snirf` recordings (`84` channels at `3.91` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `sourcedata/`: `2` retained upstream provenance files (see `earlier source notes`).
 - `code/`: BIDS conversion and curation scripts.
+
+## Task conditions and optode layout
+
+- **Events (`*_events.tsv`)**: Joint-attention task trigger codes (`1`–`6`) recorded with onset times in seconds from recording start (`duration` is `n/a` in the source triggers).
+- **Optode layout (`*_optodes.tsv`)**: Source (`S*`) and detector (`D*`) positions are stored in normalized 2D coordinates (`x`, `y` provided; `z` and template coordinates are `n/a`).
