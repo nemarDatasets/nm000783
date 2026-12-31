@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Joint attention in toddlers and pre-schoolers with ASD: fNIRS data",
-  "description": "This dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 35 children aged 2 to 4 years, 18 with autism spectrum disorder (ASD) and 17 typically developing comparison children. Participants performed a joint attention task contrasting response to joint attention with solo attention, shown as silent cartoon excerpts. The recordings were converted from the original Mendeley Data release (Homer .nirs) to BIDS-NIRS (SNIRF 1.1), with a NeuralReport quality-control derivative.",
-  "methods_description": "Data were recorded with a NIRx NIRScout system at 760 and 850 nm and a 3.90625 Hz sampling rate. The probe had 16 sources and 17 detectors forming 42 source-detector pairs (84 channels), covering bilateral frontal, temporal, parietal and part of the occipital areas at 10-10 system positions. Each child completed one joint attention run with solo attention and response-to-joint-attention (RJA) conditions, plus static baseline screens.",
+  "description": "Raw continuous-wave fNIRS recordings from 35 children aged 2 to 4 years (18 with autism spectrum disorder and 17 typically developing) performing a joint attention paradigm. The paradigm contrasted response-to-joint-attention and solo-attention conditions during silent cartoon viewing. This BIDS-NIRS (SNIRF) conversion of the Mendeley Data release covers bilateral frontal, temporal, parietal and partly occipital cortex, and includes a quality-control derivative.",
+  "methods_description": "Data were recorded with a NIRScout system (NIRx) at 760 and 850 nm and 3.91 Hz sampling, using 16 sources and 17 detectors (42 source-detector pairs) placed at standard 10-10 positions. Each child completed one joint attention task run, with solo attention and response-to-joint-attention conditions alternating with static baseline screens. Original Homer .nirs files were converted to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "term": "preschool children"
     },
     {
-      "term": "social cognition"
+      "term": "social communication"
     }
   ],
   "related_identifiers": [
@@ -66,7 +66,7 @@
     "nirs"
   ],
   "sizes": [
-    "347 MB (79 files)"
+    "55.70 MB (36 files)"
   ],
   "formats": [
     ".html",
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "460b3afb26db5e09bee419eb4ac5ebb039364ad6b5ae01d71f38f43b4225891e"
+  "source_hash": "dfeff32a9a09a971310904b0e0234abb58622d3d60ec66792def58e9fcafb0f7"
 }
